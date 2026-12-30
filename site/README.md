@@ -15,8 +15,7 @@ Sem backend e sem segredos: posts são dados versionados em
 - `media/` — MP4/poster dos cortes já produzidos localmente.
 - `manifest.webmanifest`, `sw.js`, `icons/` — PWA instalável e cache
   offline do app shell e dos dados.
-- `../netlify.toml` (na raiz do repositório) — publica a pasta `site/` e
-  define o cache de dados/mídias.
+- `netlify.toml` — publish da raiz e cache de dados/mídias.
 
 ## Conectar ao Netlify (passo do dono)
 
@@ -24,8 +23,9 @@ Sem backend e sem segredos: posts são dados versionados em
    (na raiz ou mantendo a pasta, ajustando o publish abaixo).
 2. No Netlify: **Add new site → Import an existing project → GitHub**,
    escolher o repositório.
-3. Build command: nenhum (site estático). O publish directory (`site`) já
-   vem do `netlify.toml` na raiz do repositório.
+3. Build command: nenhum (site estático). Publish directory: a pasta
+   que contém `index.html` (`.` se `site/` for a raiz do repo, ou
+   `site` se ela ficar como subpasta).
 4. Deploy. O Netlify gera a URL; nenhum endereço é presumido aqui.
 5. No celular, abrir a URL e usar **Adicionar à tela de início**
    para instalar o PWA. Amigos sem Muse acessam pelo mesmo link.
