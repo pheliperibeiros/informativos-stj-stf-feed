@@ -1,0 +1,8 @@
+name: "low_cost_explainer_feed"
+title: "Produce a low cost explainer feed with mixed video formats"
+description: "Build and feed a social style explainer feed (feed de informativos, reels, carrossel, motion graphics, faceless, canal dark, whiteboard vetorial, talking head 3D, avatar, lipsync, narração robótica, produção barata, banco de imagens, autoplay no iPhone, CSP blob) mixing rare expensive generated video with cheap narrated formats, natural narration, reusable assets and verification on the user's actual devices before calling anything fixed."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
